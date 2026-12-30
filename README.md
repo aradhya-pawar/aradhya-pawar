@@ -17,7 +17,7 @@
 
 <br/><br/>
 
-<img src="./study-table.webp" width="100%" alt="Night study table with a laptop, robot model and dumbbell" />
+<img src="./study-table.gif" width="100%" alt="Animated night study table with a working robot, twinkling stars and scrolling code" />
 
 <p><b>Robotics '29 • Nashik • GSoC 2027</b></p>
 
