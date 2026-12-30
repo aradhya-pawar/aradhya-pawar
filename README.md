@@ -48,8 +48,8 @@ Contributing to projects in the **OWASP, CircuitVerse and Apache** communities, 
 ## 📊 GitHub stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aradhya-pawar&show_icons=true&theme=tokyonight&hide_border=true" alt="Aradhya's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aradhya-pawar&layout=compact&theme=tokyonight&hide_border=true" alt="Aradhya's most used languages" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aradhya-pawar&theme=tokyonight" alt="Aradhya's GitHub stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aradhya-pawar&theme=tokyonight" alt="Aradhya's most used languages" />
 </div>
 
 <div align="center">
